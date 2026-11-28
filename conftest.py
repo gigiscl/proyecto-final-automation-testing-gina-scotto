@@ -60,23 +60,25 @@ def pytest_runtest_makereport(item, call):
     #Si se encuentra en el call y la prueba fallo
     if report.when == "call" and report.failed:
         # Se almacena en una variable toda la información de pruebas que usen el navegador.
-        driver = item.funcargs.get("driver")
+        driver = item.funcargs.get("driver") or item.funcargs.get("driver_logueado")
 
-        # Se crea la carpeta donde se van a guardar las capturas de pantalla.
-        carpeta = pathlib.Path("reports/sreenshots")
-        carpeta.mkdir(parents=True,exist_ok=True) # si existe no crea la carpeta
+        # Para que no ingrese en caso de pruebas de API.
+        if driver:
+            # Se crea la carpeta donde se van a guardar las capturas de pantalla.
+            carpeta = pathlib.Path("reports/screenshots")
+            carpeta.mkdir(parents=True,exist_ok=True) # si existe no crea la carpeta
 
-        # Se genera el nombre y formato del archivo
-        archivo = carpeta / f"{item.name}.png"
+            # Se genera el nombre y formato del archivo
+            archivo = carpeta / f"{item.name}.png"
 
-        # Realización de captura de pantalla
-        driver.save_sreenshot(str(archivo))
+            # Realización de captura de pantalla
+            driver.save_screenshot(str(archivo))
 
-        # Se perapara la imagen para incluirla al report, covirtiendo los datos
-        # Se incrusta en el html en base64
-        imagen = base64.b64encode(archivo.read_bytes()).decode("utf-8")
+            # Se perapara la imagen para incluirla al report, covirtiendo los datos
+            # Se incrusta en el html en base64
+            imagen = base64.b64encode(archivo.read_bytes()).decode("utf-8")
 
-        # Se agrega a la imagen al report como una columna
-        report.extras = [
-            pytest_html.extras.png(imagen, name="Screenshot")
-        ]
+            # Se agrega a la imagen al report como una columna
+            report.extras = [
+                pytest_html.extras.png(imagen, name="Screenshot")
+            ]
