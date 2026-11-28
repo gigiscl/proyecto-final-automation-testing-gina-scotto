@@ -20,5 +20,11 @@ def test_filtro(driver_logueado):
     # Se cambia el filtro y se verifica el producto que sale primero
     filtro_page.filtro_z_a()
     productos = catalogo_page.lista_productos()
-    
-    assert catalogo_page.nombre_primer_producto != producto
+
+    assert catalogo_page.nombre_primer_producto() != producto["nombre"]
+
+    # Se cambia el filtro a (A to Z) y se verifica que el primer producto sea el correcto
+    filtro_page.filtro_a_z()
+    assert catalogo_page.nombre_primer_producto() == producto["nombre"]
+
+

@@ -16,16 +16,16 @@ class FiltroPage:
         self.espera.until(e.element_to_be_clickable((By.CSS_SELECTOR, f"option[value='{opcion}']"))).click()
 
     def filtro_a_z(self):
-        self.seleccionar_opcion("za")
+        self.seleccionar_opcion("az")
 
     def filtro_z_a(self):
-        self.seleccionar_opcion("az")
+        self.seleccionar_opcion("za")
 
     def filtro_menor_mayor_precio(self):
         self.seleccionar_opcion("lohi")
 
 
     def filtro_mayor_menor_precio(self):
-            self.seleccionar_opcion("hilo")
+            self.seleccionar_opcion("hilos")
 
          
