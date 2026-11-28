@@ -1,0 +1,7 @@
+2026-11-28 16:46:35,199 INFO talento_tech - Se ingresa al navegador.
+2026-11-28 16:46:36,390 INFO talento_tech - Se accede a la url de la pagina web.
+2026-11-28 16:46:36,627 INFO talento_tech - Se inicio sesion correctamente.
+2026-11-28 16:46:36,627 INFO talento_tech - Iniciando prueba del filtro.
+2026-11-28 16:46:36,677 INFO talento_tech - Se verificó que el filtro esta visible.
+2026-11-28 16:46:36,677 INFO talento_tech - Se usa el filtro de (Z - A)
+2026-11-28 16:46:37,027 INFO talento_tech - Cerrando el navegador.

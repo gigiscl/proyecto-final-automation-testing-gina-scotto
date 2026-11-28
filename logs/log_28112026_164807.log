@@ -1,0 +1,14 @@
+2026-11-28 16:48:07,840 INFO talento_tech - Se ingresa al navegador.
+2026-11-28 16:48:09,287 INFO talento_tech - Se accede a la url de la pagina web.
+2026-11-28 16:48:09,525 INFO talento_tech - Se inicio sesion correctamente.
+2026-11-28 16:48:09,525 INFO talento_tech - Iniciando prueba del filtro.
+2026-11-28 16:48:09,573 INFO talento_tech - Se verificó que el filtro esta visible.
+2026-11-28 16:48:09,573 INFO talento_tech - Se usa el filtro de (Z - A)
+2026-11-28 16:48:09,728 INFO talento_tech - Se verificó que se ordeno correctamente.
+2026-11-28 16:48:09,728 INFO talento_tech - Se cambia el filtro a (A - Z)
+2026-11-28 16:48:09,851 INFO talento_tech - Se verificó que se ordeno correctamente.
+2026-11-28 16:48:09,851 INFO talento_tech - Se cambia el filtro a (mayor a menor precio)
+2026-11-28 16:48:09,990 INFO talento_tech - Se verificó que se ordeno correctamente.
+2026-11-28 16:48:09,990 INFO talento_tech - Se cambia el filtro a (menor a mayor precio)
+2026-11-28 16:48:10,147 INFO talento_tech - Se verificó que se ordeno correctamente.
+2026-11-28 16:48:10,148 INFO talento_tech - Cerrando el navegador.
