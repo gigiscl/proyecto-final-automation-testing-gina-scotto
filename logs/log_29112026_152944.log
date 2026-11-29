@@ -1,0 +1,23 @@
+2026-11-29 15:29:44,646 INFO talento_tech - Se ingresa al navegador.
+2026-11-29 15:29:45,888 INFO talento_tech - Se accede a la url de la pagina web.
+2026-11-29 15:29:46,099 INFO talento_tech - Se inicio sesion correctamente.
+2026-11-29 15:29:46,100 INFO talento_tech - Iniciando prueba del menó desplegable.
+2026-11-29 15:29:46,149 INFO talento_tech - Se verificó que el menú desplegable esta visible
+2026-11-29 15:29:46,194 INFO talento_tech - Se abrió el menú desplegable.
+2026-11-29 15:29:51,184 INFO talento_tech - Se accedió c-sssorrectamente a About
+2026-11-29 15:29:51,226 INFO talento_tech - Se volvio atras para volver a estar en el mení
+2026-11-29 15:29:51,355 INFO talento_tech - Se accedió correctamente al catalogo dinamico
+2026-11-29 15:29:51,372 INFO talento_tech - Se volvio atras para volver a estar en el mení
+2026-11-29 15:30:01,701 ERROR talento_tech - Hubo un error en la prueba del menú desplegable.
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\Curso Automatization QA\proyecto final\automation-testing\test\test_menu.py", line 34, in test_menu
+    menu_page.logout()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\HP\Documents\Curso Automatization QA\proyecto final\automation-testing\pages\menu_page.py", line 28, in logout
+    self.espera.until(e.element_to_be_clickable((By.ID,"logout_sidebar_link"))).click()
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python314\Lib\site-packages\selenium\webdriver\support\wait.py", line 121, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+
+2026-11-29 15:30:01,898 INFO talento_tech - Cerrando el navegador.

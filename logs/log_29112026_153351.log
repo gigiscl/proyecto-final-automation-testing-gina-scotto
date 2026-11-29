@@ -1,0 +1,12 @@
+2026-11-29 15:33:52,141 INFO talento_tech - Se ingresa al navegador.
+2026-11-29 15:33:53,609 INFO talento_tech - Se accede a la url de la pagina web.
+2026-11-29 15:33:53,952 INFO talento_tech - Se inicio sesion correctamente.
+2026-11-29 15:33:53,953 INFO talento_tech - Iniciando prueba del menó desplegable.
+2026-11-29 15:33:54,015 INFO talento_tech - Se verificó que el menú desplegable esta visible
+2026-11-29 15:33:54,077 INFO talento_tech - Se abrió el menú desplegable.
+2026-11-29 15:33:58,900 INFO talento_tech - Se accedió c-sssorrectamente a About
+2026-11-29 15:33:58,945 INFO talento_tech - Se volvio atras para volver a estar en el mení
+2026-11-29 15:33:59,092 INFO talento_tech - Se accedió correctamente al catalogo dinamico
+2026-11-29 15:33:59,109 INFO talento_tech - Se volvio atras para volver a estar en el mení
+2026-11-29 15:33:59,758 INFO talento_tech - Se cerro sesion correctamente.
+2026-11-29 15:33:59,758 INFO talento_tech - Cerrando el navegador.

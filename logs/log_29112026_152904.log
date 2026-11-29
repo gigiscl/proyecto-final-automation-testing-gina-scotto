@@ -1,0 +1,17 @@
+2026-11-29 15:29:05,223 INFO talento_tech - Se ingresa al navegador.
+2026-11-29 15:29:06,799 INFO talento_tech - Se accede a la url de la pagina web.
+2026-11-29 15:29:07,022 INFO talento_tech - Se inicio sesion correctamente.
+2026-11-29 15:29:07,023 INFO talento_tech - Iniciando prueba del menó desplegable.
+2026-11-29 15:29:07,078 INFO talento_tech - Se verificó que el menú desplegable esta visible
+2026-11-29 15:29:07,129 INFO talento_tech - Se abrió el menú desplegable.
+2026-11-29 15:29:11,743 INFO talento_tech - Se accedió c-sssorrectamente a About
+2026-11-29 15:29:11,785 INFO talento_tech - Se volvio atras para volver a estar en el mení
+2026-11-29 15:29:11,941 INFO talento_tech - Se accedió correctamente al catalogo dinamico
+2026-11-29 15:29:11,962 INFO talento_tech - Se volvio atras para volver a estar en el mení
+2026-11-29 15:29:11,962 ERROR talento_tech - Hubo un error en la prueba del menú desplegable.
+Traceback (most recent call last):
+  File "C:\Users\HP\Documents\Curso Automatization QA\proyecto final\automation-testing\test\test_menu.py", line 34, in test_menu
+    menu_page.logout()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: MenuPage.logout() takes 0 positional arguments but 1 was given
+2026-11-29 15:29:12,225 INFO talento_tech - Cerrando el navegador.

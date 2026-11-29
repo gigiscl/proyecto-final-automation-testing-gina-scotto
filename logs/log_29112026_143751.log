@@ -1,0 +1,7 @@
+2026-11-29 14:37:51,962 INFO talento_tech - Se ingresa al navegador.
+2026-11-29 14:37:53,143 INFO talento_tech - Se accede a la url de la pagina web.
+2026-11-29 14:37:53,378 INFO talento_tech - Se inicio sesion correctamente.
+2026-11-29 14:37:53,378 INFO talento_tech - Iniciando prueba del menó desplegable.
+2026-11-29 14:37:53,451 INFO talento_tech - Se verificó que el menú desplegable esta visible
+2026-11-29 14:37:53,506 INFO talento_tech - Se abrió el menú desplegable.
+2026-11-29 14:37:59,870 INFO talento_tech - Cerrando el navegador.
