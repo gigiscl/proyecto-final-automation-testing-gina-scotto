@@ -21,4 +21,7 @@ class CarritoPage:
         # se le saca el signo de pesos al texto para poder compararlo con el texto del json
         return float(precio.replace("$",""))
 
+    def ir_a_checkout(self):
+        self.espera.until(e.element_to_be_clickable((By.ID,"checkout"))).click()
+
     

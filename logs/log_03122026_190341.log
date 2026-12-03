@@ -1,0 +1,14 @@
+2026-12-03 19:03:42,208 INFO talento_tech - Se ingresa al navegador.
+2026-12-03 19:03:43,525 INFO talento_tech - Se accede a la url de la pagina web.
+2026-12-03 19:03:43,747 INFO talento_tech - Se inicio sesion correctamente.
+2026-12-03 19:03:43,748 INFO talento_tech - Iniciando prueba de checkout.
+2026-12-03 19:03:43,748 INFO talento_tech - Capturando primer producto del json.
+2026-12-03 19:03:43,932 INFO talento_tech - Se agregó el primer producto del json al carrito.
+2026-12-03 19:03:44,092 INFO talento_tech - Se redirigio a la pagina del carrito
+2026-12-03 19:03:44,202 INFO talento_tech - Se dirigió al chechout.
+2026-12-03 19:03:44,202 INFO talento_tech - Ingresando datos.
+2026-12-03 19:03:44,437 INFO talento_tech - Se dirigió a la página del pago.
+2026-12-03 19:03:44,505 INFO talento_tech - Se finalizo el checkout correctamente.
+2026-12-03 19:03:44,561 INFO talento_tech - Se generó un pdf de la orden de compra.
+2026-12-03 19:03:44,626 INFO talento_tech - Se volvio al catalogo de la página.
+2026-12-03 19:03:44,626 INFO talento_tech - Cerrando el navegador.

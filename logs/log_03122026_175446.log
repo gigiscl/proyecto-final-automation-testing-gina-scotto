@@ -1,0 +1,9 @@
+2026-12-03 17:54:46,940 INFO talento_tech - Se ingresa al navegador.
+2026-12-03 17:54:48,460 INFO talento_tech - Se accede a la url de la pagina web.
+2026-12-03 17:54:48,729 INFO talento_tech - Se inicio sesion correctamente.
+2026-12-03 17:54:48,730 INFO talento_tech - Iniciando prueba de checkout.
+2026-12-03 17:54:48,742 INFO talento_tech - Capturando primer producto del json.
+2026-12-03 17:54:48,848 INFO talento_tech - Se agregó el primer producto del json al carrito.
+2026-12-03 17:54:48,925 INFO talento_tech - Se redirigio a la pagina del carrito
+2026-12-03 17:55:03,475 INFO talento_tech - 
+2026-12-03 17:55:03,685 INFO talento_tech - Cerrando el navegador.
